@@ -1,0 +1,40 @@
+{
+  "name": "cet6-study",
+  "version": "1.0.0",
+  "description": "CET-6 六级刷题系统 - 2024-2025年真题交互式练习",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win --x64"
+  },
+  "build": {
+    "appId": "com.cet6.study",
+    "productName": "CET6六级刷题系统",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "app.html",
+      "icon.ico"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "CET6六级刷题系统"
+    }
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "keywords": ["cet6", "english", "exam", "study", "electron"],
+  "author": "kkk516727",
+  "license": "MIT"
+}
